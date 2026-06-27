@@ -1,2 +1,2 @@
 # robotic
-trabalos relacionados a robótica e IoT
+trabalhos relacionados a robótica e IoT
